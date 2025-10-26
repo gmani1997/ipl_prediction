@@ -1,0 +1,34 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+<title>App2 Courses</title>
+</head>
+<body>
+
+<h1>App2 courses are as follows:</h1>
+<p>{{context}}</p>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>App2 Courses</title>
+</head>
+<body>
+
+<h1>App2 courses are as follows:</h1>
+
+{% for course_obj in courses %}
+    <div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
+        <h2>Course Name: {{ course_obj.course_name }}</h2>
+        <p>Duration: {{ course_obj.duration }}</p>
+        <p>Instructor: {{ course_obj.instructor }}</p>
+    </div>
+{% empty %}
+    <p>No courses found currently!</p>
+{% endfor %}
+
+</body>
+</html>
